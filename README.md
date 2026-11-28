@@ -1,6 +1,6 @@
 # Hi, I'm KJ 👋
 
-## 🎯 Agentic Platform Engineer • Camunda 8 • Spring Boot • Kubernetes • Terraform • Sovereign Cloud • In-House • Remote-First
+## 🎯 Agentic Platform Engineer • Camunda 8 • Spring Boot • Kubernetes • Terraform • Sovereign Cloud • In-House Role • Remote-First
 
 * I build resilient **infrastructure for Agentic AI within governed, deterministic workflows**.
 * My focus is on engineering **scalable**, **audit-ready** architectures for highly regulated industries where **data sovereignty**, **compliance**, and **autonomous execution** meet.
@@ -10,13 +10,13 @@
 ## 🚀 Core Competencies
 *   **Top Skills: Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform**
 *   **Engineering:** Java • Spring Security • Python • CI/CD Pipelines (GitHub, Tekton, Maven, OWASP, Sonar)
-*   **Sovereign AI:** LLM Inference (vLLM, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough)
+*   **Sovereign AI:** LLM Inference (vLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough)
 *   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD) • MLOps
 *   **Data:** SQL • PostgreSQL • AWS RDS Aurora
-*   **Observability & Compliance:** IT Observability (Grafana, AWS Cloudwatch) • Compliance as Code (DORA, KRITIS)
+*   **Observability & Compliance:** IT Observability (Grafana, AWS CloudWatch) • Compliance as Code (DORA, KRITIS)
 *   **Frontend & UI:** Client/Server communication • JavaScript foundation
-*   **AI Harness Engineering**:  • Agentic Tooling, MCP & RAG Integration • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
-*   **Methodology & Leadership:** Scrumban • Trained ~150 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
+*   **AI Harness Engineering:**  Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
+*   **Methodology & Leadership:** Scrumban • Trained ~175 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
 
 ---
 
@@ -44,7 +44,7 @@
 
 ## 🔗 Connect with me
                                                                                                                          
-* [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](www.linkedin.com/in/kj-hilger-b7209b3b4/) &nbsp; [<img src="https://img.shields.io/badge/XING-006567?style=for-the-badge&logo=xing&logoColor=white" />](https://www.xing.com/profile/KarlJosef_Hilger)
+* [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/kj-hilger-b7209b3b4/) &nbsp; [<img src="https://img.shields.io/badge/XING-006567?style=for-the-badge&logo=xing&logoColor=white" />](https://www.xing.com/profile/KarlJosef_Hilger)
 * Open for exchanges on Agentic AI & Sovereign Cloud architectures
 * Please visit my professional profiles for professional history and career details.
 
@@ -66,7 +66,8 @@
 * **OS:** Debian-based distributions
 * **IDE & Plugins:** IntelliJ IDEA • Maven Helper, GitToolBox • SpotBugs, TestMe, TestAutomation • Terraform & HCL • Kubernetes, Go Template • DevoxxGenie
 * **Local AI Harness for Interactive Review:** DevoxxGenie (IntelliJ) with MCP (`fetch-url-mcp`) • LM Studio (`Gemma-4-12B-QAT`)
-* **Remote AI Harness for Autonomous Software Development**: Self-Hosted Agent Sandboxes (OpenHands, Docker) • Self-Hosted vLLM (`Qwen2.5-Coder-7B-Instruct-AWQ`) with fallback to Cloud-Hosted OpenRouter (`Qwen3-Coder-Next`)
+* **Remote AI Harness for Autonomous Software Development:** Self-Hosted Agent Sandboxes (OpenHands, Docker) • Self-Hosted vLLM (`Qwen2.5-Coder-7B-Instruct-AWQ`) with fallback to Cloud-Hosted OpenRouter (`Qwen3-Coder-Next`)
+
 ---
 
 ## GitHub Repositories
