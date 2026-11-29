@@ -11,7 +11,7 @@
 *   **Top Skills: Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform**
 *   **Engineering:** Java • Spring Security • Python • CI/CD Pipelines (GitHub, Tekton, Maven, OWASP, Sonar)
 *   **Sovereign AI:** LLM Inference (vLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough)
-*   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD) • MLOps
+*   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD)
 *   **Data:** SQL • PostgreSQL • AWS RDS Aurora
 *   **Observability & Compliance:** IT Observability (Grafana, AWS CloudWatch) • Compliance as Code (DORA, KRITIS)
 *   **Frontend & UI:** Client/Server communication • JavaScript foundation
