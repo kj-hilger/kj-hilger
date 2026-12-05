@@ -10,11 +10,10 @@
 ## 🚀 Core Competencies
 *   **Top Skills: Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform**
 *   **Engineering:** Java • Spring Security • Python • CI/CD Pipelines (GitHub, Tekton, Maven, OWASP, Sonar)
-*   **Sovereign AI:** LLM Inference (vLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough)
+*   **Sovereign LLMOps:** LLM Inference (vLLM, LiteLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough, NVIDIA GPU Operator)
 *   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD)
 *   **Data:** SQL • PostgreSQL • AWS RDS Aurora
 *   **Observability & Compliance:** IT Observability (Grafana, AWS CloudWatch) • Compliance as Code (DORA, KRITIS)
-*   **Frontend & UI:** Client/Server communication • JavaScript foundation
 *   **AI Harness Engineering:**  Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
 *   **Methodology & Leadership:** Scrumban • Trained ~175 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
 
@@ -30,7 +29,7 @@
     <img src="https://images.credly.com/size/340x340/images/64199ea4-77c5-4bd5-8652-08c357b3330a/blob" alt="Linux Essentials" width="80" height="80" style="opacity: 0.8; margin-right: 12px;"/>
   </a>
   <a href="https://www.credly.com/badges/ad078eb1-1369-4ad7-b825-e64dfe8b685f" target="_blank" rel="noreferrer">
-    <img src="https://images.credly.com/size/340x340/images/0e717fa5-93a1-4203-964c-051b4734b7eb/blob" alt="Terraform Associate" width="80" height="80" style="opacity: 0.8;"/>
+    <img src="https://images.credly.com/size/340x340/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/blob" alt="Terraform Associate" width="80" height="80" style="opacity: 0.8;"/>
   </a>
   <a href="docs/certification_istqb.jpg" target="_blank" rel="noreferrer">
     <img src="docs/ctfl.jpg" alt="ISTQB Advanced Level Test Management" width="80" height="80" style="opacity: 0.8;"/>
@@ -52,7 +51,7 @@
 
 ## 💡 Portfolio Scope
 
-* My professional role involves navigating the high-stakes complexities of making **critical trade-offs between quality, velocity, and cost** along with "political" discussions in a complex, large-scale enterprise landscape - these outputs remain confidential within corporate repositories.
+* My professional role involves navigating complex enterprise landscapes—balancing **critical trade-offs between quality, velocity, and cost** while aligning diverse stakeholders and architectural governance. Naturally, these outputs remain confidential within corporate repositories.
 * In contrast, this public space serves as a **distillation of that experience**, showcasing a modular, full-stack engineering approach.
 * My **repositories isolate specific technologies or explore organizational patterns** at a meta-level to provide clear insights into my engineering DNA.
 * Built entirely from scratch, my repos serve as sandboxed environments for **technology validation on my own sovereign hardware** and as a means for clear communication with stakeholders.
