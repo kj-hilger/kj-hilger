@@ -86,7 +86,7 @@
 * Operate Camunda 8 with **Tool Calls** to a Local LLM within enterprise-style **Kubernetes**. Don't worry about internet connection at runtime, token costs, update friction, or API changes.
 * Use this project as a starting point to understand how all components of a **self-managed enterprise setup** interact and prototype further scenarios.
 * Optimized for the **NVIDIA Jetson Orin Nano 8 GB**, a compact, cost-effective, and widely available standard edge device that is easy to reset and reprovision. It enables quiet, low-energy operation and is perfectly suited for portable, on-site demonstrations in air-gapped environments.
-* Topics: `agentic-ai` `ai-automation` `bpmn` `camunda` `camunda-8` `devops` `edge-ai` `helm-chart` `java` `jetson` `kubernetes` `linux` `llm-orchestration` `local-llm` `ollama` `platform-engineering` `self-managed` `shell-script` `spring-boot` 
+* Topics: `agentic-ai` `bpmn` `camunda` `camunda-8` `devops` `edge-ai` `helm-chart` `java` `jetson` `kubernetes` `linux` `llm-orchestration` `llmops` `local-llm` `ollama` `nvidia-gpu-operator` `platform-engineering` `self-managed` `sovereign-ai` `spring-boot` 
 
 ### Case Study: [Change Automation Core](https://github.com/kj-hilger/change-automation-core)
 
