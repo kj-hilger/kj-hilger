@@ -1,20 +1,21 @@
 # Hi, I'm KJ 👋
 
-## 🎯 Agentic Platform Engineer • Camunda 8 • Spring Boot • Kubernetes • Terraform • Sovereign Cloud • In-House Role • Remote-First
+## 🎯 Senior AI Platform Engineer • Governed Agentic AI (Camunda 8, Spring Boot) • Sovereign LLMOps • Kubernetes • Terraform
 
-* I build resilient **infrastructure for Agentic AI within governed, deterministic workflows**.
-* My focus is on engineering **scalable**, **audit-ready** architectures for highly regulated industries where **data sovereignty**, **compliance**, and **autonomous execution** meet.
+* I design and own resilient infrastructure, backend services, and delivery pipelines for AI-enabled and governed workflows - from architecture and trade-off decisions through production operation.
+* My focus is on engineering scalable, audit-ready systems and reproducible release paths where reliability, cost/quality trade-offs, compliance, and autonomous execution meet.
 
 ---
 
 ## 🚀 Core Competencies
 *   **Top Skills: Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform**
-*   **Engineering:** Java • Spring Security • Python • CI/CD Pipelines (GitHub, Tekton, Maven, OWASP, Sonar)
+*   **Engineering:** Java • Spring Security • Python • Shell • Reusable CI/CD Pipelines & Release Automation (GitHub, Tekton, Maven, OWASP, Sonar, artifact/security checks)
+*   **APIs & Identity Security:** REST • gRPC • GraphQL • IAM (SAML, OAuth2, OIDC, JWT)
 *   **Sovereign LLMOps:** LLM Inference (vLLM, LiteLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough, NVIDIA GPU Operator)
 *   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD)
 *   **Data:** SQL • PostgreSQL • AWS RDS Aurora
-*   **Observability & Compliance:** IT Observability (Grafana, AWS CloudWatch) • Compliance as Code (DORA, KRITIS)
-*   **AI Harness Engineering:**  Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
+-   **Observability & Compliance:** Observability (Grafana, AWS CloudWatch, OpenTelemetry) • Metrics, Logs, Tracing, Alerting • Compliance as Code (DORA, KRITIS)
+*   **AI Harness Engineering:** Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
 *   **Methodology & Leadership:** Scrumban • Trained ~175 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
 
 ---
@@ -44,14 +45,15 @@
 ## 🔗 Connect with me
                                                                                                                          
 * [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/kj-hilger-b7209b3b4/) &nbsp; [<img src="https://img.shields.io/badge/XING-006567?style=for-the-badge&logo=xing&logoColor=white" />](https://www.xing.com/profile/KarlJosef_Hilger)
-* Open for exchanges on Agentic AI & Sovereign Cloud architectures
+* Open for exchanges on Governed Agentic AI & Sovereign LLMOps architectures.
+* Actively exploring Senior/Staff In-House roles (Remote-First, DACH/EU).
 * Please visit my professional profiles for professional history and career details.
 
 ---
 
 ## 💡 Portfolio Scope
 
-* My professional role involves navigating complex enterprise landscapes—balancing **critical trade-offs between quality, velocity, and cost** while aligning diverse stakeholders and architectural governance. Naturally, these outputs remain confidential within corporate repositories.
+* In my professional role, I own architecture and design decisions, production reliability, and delivery pipelines in complex enterprise environments - making explicit trade-offs across quality, velocity, reliability, compliance, and cost. Naturally, production systems and proprietary configurations remain confidential within corporate repositories.
 * In contrast, this public space serves as a **distillation of that experience**, showcasing a modular, full-stack engineering approach.
 * My **repositories isolate specific technologies or explore organizational patterns** at a meta-level to provide clear insights into my engineering DNA.
 * Built entirely from scratch, my repos serve as sandboxed environments for **technology validation on my own sovereign hardware** and as a means for clear communication with stakeholders.
@@ -69,7 +71,7 @@
 
 ---
 
-## GitHub Repositories
+## 📂 GitHub Repositories
 
 ### [Sovereign Camunda Agent Lab](https://github.com/kj-hilger/sovereign-camunda-agent-lab)
 
