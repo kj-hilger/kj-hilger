@@ -14,7 +14,7 @@
 *   **Sovereign LLMOps:** LLM Inference (vLLM, LiteLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough, NVIDIA GPU Operator)
 *   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD)
 *   **Data:** SQL • PostgreSQL • AWS RDS Aurora
--   **Observability & Compliance:** Observability (Grafana, AWS CloudWatch, OpenTelemetry) • Metrics, Logs, Tracing, Alerting • Compliance as Code (DORA, KRITIS)
+*   **Observability & Compliance:** Observability (Grafana, AWS CloudWatch, OpenTelemetry) • Metrics, Logs, Tracing, Alerting • Compliance as Code (DORA, KRITIS)
 *   **AI Harness Engineering:** Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
 *   **Methodology & Leadership:** Scrumban • Trained ~175 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
 
