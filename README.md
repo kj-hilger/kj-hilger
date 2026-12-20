@@ -38,6 +38,7 @@
 </p>
 
 * ⏳ **In Preparation:** Certified Kubernetes Application Developer (CKAD)
+* ⏳ **In Preparation:** NVIDIA-Certified Associate: AI Infrastructure and Operations (NCA-AIIO)
 * Please visit my badges for a detailed list of earned skills.
 
 ---
