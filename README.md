@@ -8,15 +8,14 @@
 ---
 
 ## 🚀 Core Competencies
-*   **Top Skills: Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform**
-*   **Engineering:** Java • Spring Security • Python • Shell • Reusable CI/CD Pipelines & Release Automation (GitHub, Tekton, Maven, OWASP, Sonar, artifact/security checks)
-*   **APIs & Identity Security:** REST • gRPC • GraphQL • IAM (SAML, OAuth2, OIDC, JWT)
-*   **Sovereign LLMOps:** LLM Inference (vLLM, LiteLLM, Ollama, LM Studio) • LLM Optimization (PagedAttention, KV-Cache Tuning, FP4–FP16 Quantization) • Multi-Arch Kubernetes (ARM64/x86 GPU-Passthrough, NVIDIA GPU Operator)
-*   **Infrastructure:** Linux • AWS (VPC, IAM) • Infrastructure as Code • GitOps (Helm, ArgoCD)
-*   **Data:** SQL • PostgreSQL • AWS RDS Aurora
-*   **Observability & Compliance:** Observability (Grafana, AWS CloudWatch, OpenTelemetry) • Metrics, Logs, Tracing, Alerting • Compliance as Code (DORA, KRITIS)
-*   **AI Harness Engineering:** Agentic Tooling & Integration (DocAI, MCP, RAG, Agent2Agent) • Self-Hosted Agent Sandboxes (OpenHands, Docker) • GitOps Integration
-*   **Methodology & Leadership:** Scrumban • Trained ~175 in BPMN/DMN & ~20 in Camunda process development & ~15 in Agentic AI
+* **Top Skills:** Agentic AI • Camunda 8 • Spring Boot • Kubernetes • Terraform
+* **Backend:** Java, Spring, Python, Shell, SQL
+* **CI/CD Pipelines:** GitHub, Tekton, Maven, OWASP, Sonar
+* **APIs & Auth:** REST, gRPC, GraphQL • SAML, OAuth2, OIDC, JWT
+* **LLMOps:** vLLM, LiteLLM, Ollama, LM Studio • Nvidia GPU Operator, MIG, Multi-Tenancy
+* **Cloud & Data Infrastructure:** Linux, AWS, PostgreSQL • Helm, ArgoCD
+* **Observability & Governance:** OpenTelemetry, Grafana • DORA, KRITIS
+* **Agentic & AI Harness:** MCP, RAG • OpenHands
 
 ---
 
